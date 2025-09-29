@@ -17,11 +17,13 @@ Including another URLconf
 
 from django.contrib import admin
 from django.http import HttpResponse
-from django.urls import path
+from django.urls import path, include
 
 health_check = lambda request: HttpResponse("OK")
 
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("health-check/", health_check),
+    path("auth/", include("djoser.urls")),
+    path("auth/", include("djoser.urls.jwt")),
 ]
