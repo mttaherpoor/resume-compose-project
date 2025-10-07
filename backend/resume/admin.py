@@ -13,7 +13,7 @@ class SkillAdmin(admin.ModelAdmin):
 @admin.register(Project)
 class ProjectAdmin(admin.ModelAdmin):
     list_display = ["title", "description", "production_link", "github_link", "image", "created_at", "updated_at"]
-    search_fields = ["title", "description", "link", "image", "skills"]
+    search_fields = ["title", "description", "production_link", "github_link"]
     list_filter = ["created_at", "updated_at"]
     ordering = ["created_at"]
 

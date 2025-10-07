@@ -9,25 +9,19 @@ class SkillSerializer(serializers.ModelSerializer):
 
 
 class ProjectSerializer(serializers.ModelSerializer):
-    skills = serializers.SerializerMethodField()
+    skills = SkillSerializer(many=True)
 
     class Meta:
         model = Project
         fields = ["id", "title", "description", "production_link", "github_link", "image", "skills"]
 
-    def get_skills(self, obj):
-        return [skill.name for skill in obj.skills.all().order_by("id")]
-
 
 class ExperienceSerializer(serializers.ModelSerializer):
-    skills = serializers.SerializerMethodField()
+    skills = SkillSerializer(many=True)
 
     class Meta:
         model = Experience
         fields = ["id", "company", "position", "description", "start_date", "end_date", "location", "company_website", "skills", "is_current"]
-
-    def get_skills(self, obj):
-        return [skill.name for skill in obj.skills.all().order_by("id")]
 
 
 class EducationSerializer(serializers.ModelSerializer):
@@ -39,4 +33,4 @@ class EducationSerializer(serializers.ModelSerializer):
 class CertificationSerializer(serializers.ModelSerializer):
     class Meta:
         model = Certification
-        fields = ["id", "name", "issuing_organization", "issue_date", "expiry_date", "credential_id", "credential_url", "description"]
+        fields = ["id", "name", "issuing_organization", "issue_date", "credential_id", "credential_url", "description"]
