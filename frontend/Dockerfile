@@ -4,9 +4,18 @@ FROM node:18-alpine
 # USER app
 
 WORKDIR /app
+
 COPY package*.json ./
-RUN npm install
+
+RUN echo "Trying default npm registry..." && \
+    npm install || \
+    (echo "Default failed, switching to mirror..." && \
+     npm config set registry https://mirror-npm.runflare.com && \
+     npm config set strict-ssl false && \
+     npm install)
+
 COPY . .
 
 EXPOSE 3000
+
 CMD ["npm", "start"]

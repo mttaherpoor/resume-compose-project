@@ -136,14 +136,14 @@ const Layout: React.FC = () => {
                         <div className="flex items-center">
                             <div className="flex items-center space-x-3">
                                 <div className="w-10 h-10 bg-gradient-to-r from-primary-500 to-accent-500 rounded-xl flex items-center justify-center">
-                                    <span className="text-white font-bold text-lg">P</span>
+                                    <span className="text-white font-bold text-lg">MT</span>
                                 </div>
                                 <div>
                                     <h1 className="text-xl font-bold text-gray-900 dark:text-white">
-                                        Hadi Hajihosseini
+                                        Mohamad Taher Taherpour
                                     </h1>
                                     <p className="text-xs text-gray-500 dark:text-gray-400 hidden sm:block">
-                                        Full Stack Developer
+                                        Backend Developer
                                     </p>
                                 </div>
                             </div>

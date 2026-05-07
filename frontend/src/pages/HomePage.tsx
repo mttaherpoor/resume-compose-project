@@ -70,22 +70,25 @@ const HomePage: React.FC = () => {
                         {/* Profile Photo */}
                         <div className="flex-shrink-0">
                             <div className="w-32 h-32 lg:w-40 lg:h-40 rounded-2xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center text-white text-4xl lg:text-5xl font-bold shadow-xl">
-                                JD
+                                MT
                             </div>
                         </div>
 
                         {/* Developer Info */}
                         <div className="flex-1 text-center lg:text-left">
                             <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white mb-2">
-                                Hadi Hajihosseini
+                                Mohamad Taher Taherpour
                             </h1>
                             <h2 className="text-xl lg:text-2xl text-primary-600 dark:text-primary-400 font-semibold mb-4">
-                                Full Stack Developer
+                                Backend Developer
                             </h2>
                             <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-6 max-w-3xl">
-                                Passionate software developer with {experiences.length}+ years of experience in building
-                                scalable web applications. Specialized in React, Node.js, and modern web technologies.
-                                Always eager to learn new technologies and solve complex problems.
+                            I’m a backend developer focused on building clean, scalable, and maintainable web applications using Python and Django.
+                            I enjoy designing APIs, structuring databases, and developing systems that solve real-world problems.
+
+                            background in urban management and GIS has also given me experience working with large-scale spatial and transportation datasets,
+                             helping me approach backend development with a data-driven mindset.
+
                             </p>
 
                             {/* Contact Actions */}
